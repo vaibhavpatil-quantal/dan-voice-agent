@@ -1,0 +1,10 @@
+# editor
+.vscode/
+.idea/
+*.swp
+# os
+.DS_Store
+Thumbs.db
+# python (if you keep extract script here)
+__pycache__/
+*.pyc
